@@ -1,0 +1,1 @@
+{"version":3,"file":"conta.d.ts","sourceRoot":"","sources":["../src/conta.ts"],"names":[],"mappings":"AAAA,qBAAa,KAAK;IACd,OAAO,CAAC,KAAK,CAAS;gBAEV,YAAY,EAAE,MAAM;IAGhC,QAAQ,IAAG,MAAM;IAGjB,SAAS,CAAC,KAAK,EAAC,MAAM,GAAG,IAAI;IAG7B,KAAK,CAAC,KAAK,EAAC,MAAM,GAAG,OAAO;CAO/B"}
